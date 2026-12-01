@@ -13,7 +13,7 @@
 
 精选整理自 [@OpenAIDevs](https://x.com/OpenAIDevs/status/2098827327832822014) （长文嵌入 + 评论区）的 GPT-6 Astra 社区演示，以及 EasyVeo 复刻提示词。
 
-**84 个案例 · 中英双语文档 · EasyVeo 复刻车道 · CTA： [easyveo.com](https://easyveo.com?utm_source=github&utm_medium=referral&utm_campaign=awesome_gpt6_astra_prompts&utm_content=zh_lede)**
+**85 个案例 · 中英双语文档 · EasyVeo 复刻车道 · CTA： [easyveo.com](https://easyveo.com?utm_source=github&utm_medium=referral&utm_campaign=awesome_gpt6_astra_prompts&utm_content=zh_lede)**
 
 ## 精选项目
 
@@ -37,6 +37,7 @@
 <details>
 <summary>浏览全部案例</summary>
 
+- [War Strategy：Unity 即时战略游戏 — GPT 6.2 Astra vs Claude Fable 5.2](#cryptopiy-war-strategy-unity-rts) · @Cryptopiy
 - [Clockwork Courier — Unity 机械动作探索游戏](#ffffrrrr-cmyk-clockwork-courier) · @ffffrrrr-cmyk
 - [ORBIT · 太空探索俱乐部](#kirillnegro-orbit-exploration-club) · @kirillnegro
 - [Alex 与墨雨风暴](#alex-and-the-inkstorm) · video
@@ -124,6 +125,19 @@
 - [Lumen](#openai-showcase-lumen) · GPT-6 Astra
 
 </details>
+
+---
+
+### War Strategy：Unity 即时战略游戏 — GPT 6.2 Astra vs Claude Fable 5.2
+<a id="cryptopiy-war-strategy-unity-rts"></a>
+
+[@Cryptopiy](https://github.com/Cryptopiy) · 作者 GitHub 对比项目 · GPT 6.2 Astra（作者使用的模型名称）
+
+_作者称两个模型收到同一项任务：制作一款 Unity 即时战略游戏。仓库提供两款游戏的 Windows 构建和 Unity 源码，介绍了陆、空、海单位、战争迷雾、经济系统及 AI 对手。作者将其中一个模型称为 GPT 6.2 Astra；此处不将其改称 GPT-6 Astra，也不声称已独立验证玩法、性能或两者的相对质量。_
+
+**提示词** · [完整共用提示词（MASTER_PROMPT.md）](https://github.com/Cryptopiy/Fable52-vs-GPT62Astra/blob/main/MASTER_PROMPT.md)。作者称两个模型都收到了该文件。开头的指令是：“You are an autonomous senior game developer working alone.” 完整提示词与特定开发环境相关，请查看原文件，此处不转载。
+
+[作者原仓库](https://github.com/Cryptopiy/Fable52-vs-GPT62Astra) · [试用 EasyVeo AI 广告生成器](https://easyveo.com?utm_source=github&utm_medium=referral&utm_campaign=awesome_gpt6_astra_prompts&utm_content=cryptopiy_war_strategy_unity_rts) · [返回列表](#all-prompts)
 
 ---
 

@@ -13,7 +13,7 @@
 
 Explore GPT-6 Astra community demos scraped from [@OpenAIDevs](https://x.com/OpenAIDevs/status/2098827327832822014) (article + comments) plus EasyVeo remake prompts.
 
-**84 examples · EN + ZH · EasyVeo remake lane · CTA: [easyveo.com](https://easyveo.com?utm_source=github&utm_medium=referral&utm_campaign=awesome_gpt6_astra_prompts&utm_content=lede)**
+**85 examples · EN + ZH · EasyVeo remake lane · CTA: [easyveo.com](https://easyveo.com?utm_source=github&utm_medium=referral&utm_campaign=awesome_gpt6_astra_prompts&utm_content=lede)**
 
 ## Featured projects
 
@@ -37,6 +37,7 @@ Explore GPT-6 Astra community demos scraped from [@OpenAIDevs](https://x.com/Ope
 <details>
 <summary>Browse examples</summary>
 
+- [War Strategy: Unity RTS — GPT 6.2 Astra vs Claude Fable 5.2](#cryptopiy-war-strategy-unity-rts) · @Cryptopiy
 - [Clockwork Courier — Unity mechanical action-exploration game](#ffffrrrr-cmyk-clockwork-courier) · @ffffrrrr-cmyk
 - [ORBIT · Exploration Club](#kirillnegro-orbit-exploration-club) · @kirillnegro
 - [Alex and the Inkstorm](#alex-and-the-inkstorm) · video
@@ -134,6 +135,19 @@ Explore GPT-6 Astra community demos scraped from [@OpenAIDevs](https://x.com/Ope
 - [Type Field](#openai-showcase-type-field) · GPT-6 Astra
 
 </details>
+
+---
+
+### War Strategy: Unity RTS — GPT 6.2 Astra vs Claude Fable 5.2
+<a id="cryptopiy-war-strategy-unity-rts"></a>
+
+[@Cryptopiy](https://github.com/Cryptopiy) · creator GitHub comparison · GPT 6.2 Astra (creator's model label)
+
+_The creator says both models received the same task: build a Unity real-time strategy game. The repository presents Windows builds and Unity source for each, with ground, air, and naval units, fog of war, an economy, and an AI opponent. The creator calls one model GPT 6.2 Astra; this entry does not relabel it as GPT-6 Astra or claim independently verified gameplay, performance, or relative quality._
+
+**Prompt** · [Full shared prompt (MASTER_PROMPT.md)](https://github.com/Cryptopiy/Fable52-vs-GPT62Astra/blob/main/MASTER_PROMPT.md). The creator says both models received this file. Its opening instruction is “You are an autonomous senior game developer working alone.” The full prompt is environment-specific; read it at the source rather than here.
+
+[Original creator repository](https://github.com/Cryptopiy/Fable52-vs-GPT62Astra) · [Try EasyVeo's AI Ad Generator](https://easyveo.com?utm_source=github&utm_medium=referral&utm_campaign=awesome_gpt6_astra_prompts&utm_content=cryptopiy_war_strategy_unity_rts) · [Back to examples](#all-prompts)
 
 ---
 
